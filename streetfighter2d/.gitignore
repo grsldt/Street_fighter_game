@@ -1,0 +1,12 @@
+# Fichiers compilés et build Maven
+target/
+
+# Cache de l'IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# Fichiers système
+.DS_Store
